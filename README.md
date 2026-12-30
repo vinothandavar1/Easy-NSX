@@ -8,9 +8,8 @@ A self-contained, interactive browser-based lab for learning core VMware NSX con
 - **Logical Routing** — Distributed East-West routing (`T1-DR`) and North-South routing (`T0-SR`)
 
 ## How to Use
-1. Extract this `.zip` archive anywhere on your computer.
-2. Double-click **`nsx_simulator.html`** to open it in any modern browser (Chrome, Edge, Firefox, Safari). No internet connection, server, or dependencies required.
-3. Try these lab exercises:
+1. Double-click **`nsx_simulator.html`** to open it in any modern browser (Chrome, Edge, Firefox, Safari). No internet connection, server, or dependencies required.
+2. Try these lab exercises:
    - **Same-Segment L2 Switching:** Set Source to `Web-VM1` and Destination to `Web-VM2`, then click **Send Packet**.
    - **Cross-Host East-West Routing (Geneve):** Set Source to `Web-VM1` and Destination to `App-VM1`, then click **Step** through each stage.
    - **Transport Zone Failure Simulation:** Uncheck **ESXi-2 in Overlay-TZ** and re-send `Web-VM1 → App-VM1` to observe the packet drop.
